@@ -106,3 +106,7 @@
 * Do you have any other specifications or need specific functionality that has not been addressed?
 * What is your time frame for total project completion?
 * Will you be looking for keyword optimization beyond the design/development scope?
+
+
+## indicateurs de succès? KeyPerformanceIndicateur - KPI
+## deadline
