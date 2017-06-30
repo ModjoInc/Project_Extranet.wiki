@@ -13,7 +13,8 @@
   - importance de l'expérience utilisateur;
   - réservation d'un local en différentes étapes: 
      - clarté du processus de visualisation des locaux disponibles;
-     - implémentation d'un calendrier;
+     - implémentation d'un calendrier;  
      - fonction de filtrage à partir des caractéristiques et options demandées;
   - Lien LinkedIn pour les utilisateurs (login?)
   - inclusion d'un système type Joan (https://getjoan.com) pour la mise à jour de la disponibilité des salles.
+  - développement du projet en itérations courtes; nous tiendrons au courant le client de l'avancement du projet de manière hebdomadaire.
