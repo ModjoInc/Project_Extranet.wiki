@@ -1,7 +1,10 @@
 ## Frameworks
 - Bootstrap 3.3.7
 - jQuery 3.2.1
-- sass 
+- sass
+ 
+## Package Manager
+- [Yarn](https://yarnpkg.com/en/docs/getting-started)
 
 ## Règles 
 - Indentation : tab
