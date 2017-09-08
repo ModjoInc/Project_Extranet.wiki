@@ -5,7 +5,7 @@
 
 ## Règles 
 - Indentation : tab
-- Pour le css : BEM et smaccs 
+- Pour le css : BEM et [smaccs](https://smacss.com/book/) 
 
 
 
