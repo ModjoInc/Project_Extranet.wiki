@@ -7,7 +7,8 @@
 - Indentation : tab
 - Pour le css : BEM et [smaccs](https://smacss.com/book/) 
 
-
+## Divers
+- icons: [Font AWesome](http://fontawesome.io/)
 
 
 
